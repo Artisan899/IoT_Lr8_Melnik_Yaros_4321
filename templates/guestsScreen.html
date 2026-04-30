@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Guests Screen</title>
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+    <script src="{{ url_for('static', filename='js/guestsScreen.js') }}"></script>
+</head>
+<body>
+
+    <h2>Экран посетителей</h2>
+
+    <p>Device ID: <input type="text" id="gs_device_id" readonly></p>
+    <p>Screen ID: <input type="text" id="gs_screen_id" readonly></p>
+    <p>Free Tables: <input type="text" id="gs_free_tables" readonly></p>
+    <p>Occupied Tables: <input type="text" id="gs_occupied_tables" readonly></p>
+    <hr>
+
+    <h3>Изменяемые настройки:</h3>
+    <p>Status: <input type="text" id="gs_status"></p>
+    <p>Location: <input type="text" id="gs_location"></p>
+
+    <button onclick="get_guests_screen_data()">Получить</button>
+    <button onclick="send_guests_screen_settings()">Отправить</button>
+
+    <br><br>
+    <a href="/">Админ-панель</a>
+
+</body>
+</html>

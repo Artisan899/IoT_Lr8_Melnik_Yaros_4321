@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Дисплей гостя</title>
+    <script src="{{ url_for('static', filename='js/guest.js') }}"></script>
+</head>
+<body>
+    <h2>Дисплей гостя — Стол <span id="table_number">...</span></h2>
+    <ul>
+        <li><a href="/guest/menu">Меню</a></li>
+        <li><a href="/guest/order">Заказать</a></li>
+        <li><a href="/guest/payment">Оплатить</a></li>
+        <li><button onclick="callWaiter()">Вызвать официанта</button></li>
+    </ul>
+    <br>
+    <a href="/">Админ-панель</a>
+</body>
+</html>

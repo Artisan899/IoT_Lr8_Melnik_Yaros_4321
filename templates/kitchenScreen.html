@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Kitchen Screen</title>
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+    <script src="{{ url_for('static', filename='js/kitchenScreen.js') }}"></script>
+</head>
+<body>
+
+    <h2>Кухонный экран</h2>
+
+    <p>Device ID: <input type="text" id="ks_device_id" readonly></p>
+    <p>Screen ID: <input type="text" id="ks_screen_id" readonly></p>
+    <p>Orders Count: <input type="text" id="ks_orders_count" readonly></p>
+    <hr>
+
+    <h3>Выбор цеха:</h3>
+    <p>Station:
+        <select id="ks_station_select" onchange="loadKitchenByStation()">
+            <option value="">-- Выберите цех --</option>
+            <option value="Горячий цех">Горячий цех</option>
+            <option value="Холодный цех">Холодный цех</option>
+            <option value="Бар">Бар</option>
+        </select>
+    </p>
+    <hr>
+
+    <h3>Заказы:</h3>
+    <div id="orders_list">
+        <p>Выберите цех для просмотра заказов</p>
+    </div>
+
+    <br>
+    <button id="serve_btn" onclick="serveFirstOrder()" style="display:none;">Отдать заказ</button>
+
+    <br><br>
+    <a href="/">Админ-панель</a>
+
+</body>
+</html>

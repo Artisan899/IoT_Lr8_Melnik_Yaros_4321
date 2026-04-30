@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Guest Display</title>
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+    <script src="{{ url_for('static', filename='js/guestDisplay.js') }}"></script>
+</head>
+<body>
+
+    <h2>Дисплей гостя</h2>
+
+    <p>Device ID: <input type="text" id="gd_device_id" readonly></p>
+    <p>Display ID: <input type="text" id="gd_display_id" readonly></p>
+    <hr>
+
+    <h3>Изменяемые настройки:</h3>
+    <p>Status: <input type="text" id="gd_status"></p>
+    <p>Location: <input type="text" id="gd_location"></p>
+    <p>Table Number: <input type="text" id="gd_table_number"></p>
+    <p>Current Order: <input type="text" id="gd_current_order"></p>
+    <p>Waiter Called: <input type="text" id="gd_waiter_called"></p>
+    <p>Is Paid: <input type="text" id="gd_is_paid"></p>
+
+    <button onclick="get_guest_display_data()">Получить</button>
+    <button onclick="send_guest_display_settings()">Отправить</button>
+
+    <br><br>
+    <a href="/">Админ-панель</a>
+
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Заказать</title>
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+    <script src="{{ url_for('static', filename='js/guest_order.js') }}"></script>
+</head>
+<body>
+    <h2>Заказать</h2>
+
+    <div id="menu_items"></div>
+
+    <h3>Текущий заказ:</h3>
+    <div id="cart"></div>
+    <p>Общая сумма: <span id="total_price">0</span> руб.</p>
+
+    <button id="place_order_btn" onclick="placeOrder()">Заказать</button>
+    <p id="order_status"></p>
+    <br>
+    <a href="/guest">← Назад</a>
+</body>
+</html>

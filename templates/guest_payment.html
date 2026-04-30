@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Оплатить</title>
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+    <script src="{{ url_for('static', filename='js/guest_payment.js') }}"></script>
+</head>
+<body>
+    <h2>Оплатить заказ</h2>
+
+    <div id="order_info"></div>
+
+    <button id="pay_btn" onclick="payOrder()" style="display:none;">Оплатить</button>
+    <br><br>
+    <a href="/guest">← Назад</a>
+</body>
+</html>

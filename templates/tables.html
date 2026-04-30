@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Управление столами</title>
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+    <script src="{{ url_for('static', filename='js/tables.js') }}"></script>
+</head>
+<body>
+
+    <h2>Управление столами</h2>
+
+    <p>Количество свободных столов: <input type="text" id="free_tables" readonly></p>
+    <p>Количество занятых столов: <input type="text" id="occupied_tables" readonly></p>
+    <p>Свободные столы: <input type="text" id="free_tables_list" readonly size="30"></p>
+    <p>Занятые столы: <input type="text" id="occupied_tables_list" readonly size="30"></p>
+    <hr>
+
+    <p>Номер стола: <input type="text" id="table_number">
+    <p>
+    <button onclick="occupy_table()">Разместить гостя</button>
+    <button onclick="free_table()">Освободить стол</button></p>
+
+    <br>
+    <a href="/">Админ-панель</a>
+
+</body>
+</html>

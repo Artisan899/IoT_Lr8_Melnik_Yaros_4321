@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Кондиционеры</title>
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+    <script src="{{ url_for('static', filename='js/climateController.js') }}"></script>
+</head>
+<body>
+
+    <h2>Климат-контроль</h2>
+
+    <p>Device ID: <input type="text" id="climate_device_id" readonly></p>
+    <p>Controller ID: <input type="text" id="climate_controller_id" readonly></p>
+    <p>Current temp: <input type="text" id="climate_current_temp" readonly></p>
+    <hr>
+
+    <h3>Изменяемые настройки:</h3>
+    <p>Status: <input type="text" id="climate_status"></p>
+    <p>Location: <input type="text" id="climate_location"></p>
+    <p>Zone: <input type="text" id="climate_zone"></p>
+    <p>Target temp: <input type="text" id="climate_target_temp"></p>
+    <p>Mode: <input type="text" id="climate_mode"></p>
+
+    <button onclick="get_climate_data()">Получить</button>
+    <button onclick="send_climate_settings()">Отправить</button>
+
+    <br><br>
+    <a href="/">Админ-панель</a>
+
+</body>
+</html>
